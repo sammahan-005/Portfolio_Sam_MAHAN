@@ -1,0 +1,163 @@
+/* Header */
+body{
+    font-family: 'Inter', sans-serif;
+    background-color: rgb(245, 245, 245);
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+header nav.h1 ul.h11{
+    list-style-type: none;
+	display: flex ;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    
+}
+
+header nav.h1 ul.h11 a{
+    text-decoration: none;
+    color: rgb(103, 102, 102);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+header nav.h1 ul.h11 li :hover{
+    transition: 1s ease;
+    transform: scale(2);
+    color: purple;
+   
+}
+
+
+header nav.h1 ul.h11 li.h111 a{
+    color: purple;
+}
+
+/* Hero */
+
+section.hero1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: -20rem;
+    padding-top: 7rem;
+}
+
+section.hero1 div.hero11{
+    width: 50%;
+    padding-left: 10rem;
+}
+
+section.hero1 div.hero12{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+section.hero1 div.hero11 p.p1{
+    font-size: 1.5rem;
+    color: rgba(0,0,0,0.75);
+}
+
+section.hero1 div.hero11 p.p2{
+    color: grey;
+}
+
+section.hero1 div.hero11 p.p2 span.s1{
+    color: green;
+}
+
+section.hero1 div.hero11 p.p2 span.s2{
+    color: red;
+}
+
+section.hero1 div.hero11 p.p2 span.s3{
+    color: yellow;
+}
+
+section.hero1 div.hero11 h1{
+    font-size: 4rem;
+    font-weight: bold;
+    
+}
+
+section.hero1 div.hero11 h1 span{
+    color: purple;
+}
+
+section.hero1 div.hero11 div.hero111{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    gap: 0.5rem;
+  
+   
+}
+
+section.hero1 div.hero11 div.hero111 button.bt1{
+    background-color: black;
+    border-radius: 5px;
+    height: 2rem;
+    width: 7.5rem;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.3);
+    cursor: pointer;
+    border: 0cap;
+}
+
+section.hero1 div.hero11 div.hero111 button.bt2{
+    background-color: rgba(220, 220, 220, 0.7);
+    border-radius: 5px;
+    height: 2rem;
+    width: 7.5rem;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.3);
+    cursor: pointer;
+    border: 0cap;
+    
+}
+
+section.hero1 div.hero11 div.hero111 button:hover{
+    opacity: 0.7;
+    transition: .3s ease;
+}
+
+section.hero1 div.hero11 div.hero111 button.bt1 a{
+    text-decoration: none;
+    color: white;
+   
+}
+
+section.hero1 div.hero11 div.hero111 button.bt2 a{
+    text-decoration: none;
+    color: black;
+    
+}
+
+section.hero1 div.hero12 div.hero121{
+    width: 17rem;
+    height: 17rem;
+    border-radius: 100%;
+    border: 2px solid rgb(196, 196, 196);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+section.hero1 div.hero12 img{
+    width: 15rem;
+    height: 15rem;
+    border-radius: 100%;
+    background-color: purple;
+    ;
+}
+
+
+

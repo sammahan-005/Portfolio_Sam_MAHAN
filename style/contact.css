@@ -1,0 +1,167 @@
+/* Header */
+body{
+    font-family: 'Inter', sans-serif;
+    background-color: rgb(245, 245, 245);
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+header nav.h1 ul.h11{
+    list-style-type: none;
+	display: flex ;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    
+}
+
+header nav.h1 ul.h11 a{
+    text-decoration: none;
+    color: rgb(103, 102, 102);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+header nav.h1 ul.h11 li :hover{
+    transition: 1s ease;
+    transform: scale(2);
+    color: purple;
+   
+}
+
+/* Hero */
+.hero1{
+
+display: flex;
+flex-direction: row;
+/* background-color: aqua; */
+justify-content: center;
+align-items: center;
+gap: 10rem;
+height: 30rem;
+margin-top: 4rem;
+
+
+}
+
+.hero11{
+    margin-left: 5rem;
+    
+}
+
+.hero111{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    margin-bottom: 1rem;
+}
+.he1, .he2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap:1rem
+
+}
+
+.hero112{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    gap: 5rem;
+    margin-bottom: 1rem;
+}
+.he3, .he4{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 1rem;
+
+}
+
+.hero113{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.s1{
+    color: red;
+}
+
+section.hero1 input{
+    
+    /* border:  1px solid #fff; */
+    outline: none;
+    cursor: pointer;border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    background-color: rgb(245, 245, 245);
+    font-size: medium;
+    font-weight: bold;
+}
+
+section.hero1 div.hero11  input#send{
+    border: 2px solid black;
+    width: 50%;
+    height: 2rem;
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+    box-shadow: 0 4px 250px black;
+}
+
+section.hero1 div.hero11  input#send:hover{
+    background-color: purple;
+    border: 2px solid purple;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+.hero12{
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+   
+    
+    
+}
+
+.hero12 img{
+    width: 37rem;
+    height: 100%;
+    border-radius: 10px;
+    animation: anim 2s ;
+     
+    
+}
+
+.hero114{
+    margin: 40px;
+}
+
+.send{
+    width: 50%;
+}
+
+@keyframes anim{
+    from{
+        transform: translateX(13rem);
+        filter: blur(2px);
+    }
+    to{
+        transform: translateX(0);
+        filter: blur(0px);
+    }
+}

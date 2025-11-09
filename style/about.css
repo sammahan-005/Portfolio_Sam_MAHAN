@@ -1,0 +1,218 @@
+/* Header */
+body{
+    font-family: 'Inter', sans-serif;
+    background-color: rgb(245, 245, 245);
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+header nav.h1 ul.h11{
+    list-style-type: none;
+	display: flex ;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    
+}
+
+header nav.h1 ul.h11 a{
+    text-decoration: none;
+    color: rgb(103, 102, 102);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+header nav.h1 ul.h11 li :hover{
+    transition: 1s ease;
+    transform: scale(2);
+    color: purple;
+   
+}
+
+
+header nav.h1 ul.h11 li.h113 a{
+    color: purple;
+}
+
+/* Hero */
+section.hero1{
+    padding-left: 10rem;
+}
+
+section.hero1 div.hero11 h1.hero111{
+    font-size: 50px;
+    font-weight: bold;
+}
+
+section.hero1 div.hero11 h1.hero111 span.s1{
+    
+    color: purple;
+
+}
+
+section.hero1 div.hero12{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    gap: 1rem;
+   
+
+}
+
+section.hero1 div.hero12 div.hero121 p{
+    color: purple;
+}
+
+section.hero1 div.hero12 div.hero121{
+    background-color: purple;
+    width: 0.5rem;
+    height: 100%;
+    border: 2px solid purple;
+}
+
+section.hero1 div.hero12 div.hero122 p.p1{
+    color:gray;
+    font-size: 20px;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+section.hero1 div.hero13{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: top;
+    gap: 10rem;
+
+}
+
+section.hero1 div.hero13 p.p2{
+
+    font-size: 20px;
+    font-weight: 700;
+
+}
+
+
+section.hero1 div.hero13 div.hero131{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    width: 30%;
+    height: 100%;
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311{
+    height: 12rem;
+    background-color: rgb(208, 207, 207);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311 div.ob{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    background-color: rgb(208, 207, 207);
+    overflow: hidden;
+    height: 90%;
+    width: 90%;
+    
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311 div.ob div{
+
+    display: flex;
+    flex-direction: raw;
+    align-items: center;
+    gap: 0.5rem;
+    
+
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311 div.ob div.hero13111{
+    animation: trans 60s infinite;
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311 div.ob div.hero13112{
+    animation: trans1 60s infinite;
+    
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311 div.ob div.hero13113{
+    animation: trans 60s infinite;
+    
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311 div.ob p{
+    font-weight: lighter;
+    font-size: large;
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311 div.ob div.hero13111 div{
+    background-color: black;
+    color:rgb(208, 207, 207);
+    border-radius: 10px;
+    height: 2rem;
+    align-items: center;
+    
+
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311 div.ob div.hero13112 div{
+    background-color: black;
+    color:rgb(208, 207, 207);
+    border-radius: 10px;
+    height: 2rem;
+    align-items: center;
+
+}
+
+section.hero1 div.hero13 div.hero131 div.hero1311 div.ob div.hero13113 div{
+    background-color: black;
+    color:rgb(208, 207, 207);
+    border-radius: 10px;
+    height: 2rem;
+    align-items: center;
+
+}
+
+section.hero1 div.hero13 div.hero132{
+    background-color: rgb(208, 207, 207);
+}
+
+@keyframes trans{
+    from{
+        transform: translateX(-270px);
+        
+    }
+
+    to{
+        transform: translateX(270px);
+    }
+}
+
+
+@keyframes trans1{
+    from{
+        transform: translateX(270px);
+        
+    }
+
+    to{
+        transform: translateX(-270px);
+    }
+}
